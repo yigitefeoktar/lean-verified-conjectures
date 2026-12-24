@@ -1,0 +1,56 @@
+# Lean-verified conjectures
+
+Small open conjectures, mostly observations that OEIS entries list as empirical ("Empirically …"
+or "It appears that …"), settled for all n and checked by the Lean 4 proof assistant with
+Mathlib. A result is listed here only when Lean accepts the whole proof.
+
+## Results
+
+| OEIS | Observation (quoted from the entry) | Result | Proof |
+| :--- | :--- | :--- | :--- |
+| [A394343](https://oeis.org/A394343) | "Empirically every term k > 5 also satisfies k == 2 (mod 6) (checked to 10000)." | Proved | [proofs/A394343.md](proofs/A394343.md) |
+| [A375485](https://oeis.org/A375485) | "Empirically, if 2^k <= n < 2^(k+1) then a(n) + a(A054429(n)) only depends on k." | Proved | [proofs/A375485.md](proofs/A375485.md) |
+| [A377464](https://oeis.org/A377464) | "Empirically, a(A075930(n)) == 1 (mod 2)." | Proved | [proofs/A377464.md](proofs/A377464.md) |
+| [A383776](https://oeis.org/A383776) | "It appears that for n >= 2 a(n-2) is the number of lattice points in the n-dimensional lattice polytope defined … by the equations x_i >= 0 for every i, sum_i x_i <= n and x_1 + x_2 <= 2." | Proved | [proofs/A383776.md](proofs/A383776.md) |
+| [A387911](https://oeis.org/A387911) | "It appears that for n > 1 the number of n-digit terms is A229127(n)." | Proved | [proofs/A387911.md](proofs/A387911.md) |
+
+Each proof document gives the argument in ordinary mathematical language, then explains how
+the Lean files state and prove it.
+
+## Checking the proofs yourself
+
+You need [Lean 4](https://lean-lang.org/install/) (elan). Then run, in this folder:
+
+```sh
+lake exe cache get        # download the prebuilt Mathlib (several GB)
+lake build                # check every proof
+lake env lean Verify.lean # restate each claim and list the axioms it uses
+```
+
+`lake build` must finish without errors. `Verify.lean` restates each claim exactly as defined in
+its `Statement.lean` file and prints the axioms each proof uses. The only axioms should be
+`propext`, `Classical.choice` and `Quot.sound`, the standard axioms of Lean and Mathlib. There
+must be no `sorryAx`, which would mark an unfinished proof. The project uses Lean
+`v4.38.0-rc2` and Mathlib `v4.38.0-rc2`.
+
+## Layout
+
+For each sequence, `MathsFactory/OeisA<number>/` contains the following files. (The Lean
+namespace `MathsFactory` comes from the research setup the proofs were made in.)
+
+- `Statement.lean` defines the sequence and the claim `Claim` directly from the OEIS wording.
+  It also contains small `example`s that check the definitions against the first terms in the
+  entry. Read this file to confirm that the formal claim says what the OEIS entry says.
+- `Proof.lean` contains `theorem proof : Claim`, sometimes with helper lemmas in a separate file.
+- For A387911, `ClaudeCount.lean` contains a second proof of the same claim, written
+  independently.
+
+## How these proofs were made
+
+The proofs were found with AI assistance, using OpenAI GPT-6.3 Astra and Anthropic Claude
+Opus 5.5 models in a research setup that targets little-known open problems. Each formal
+statement was written by a model from one company and checked against the OEIS entry by a
+model from the other, before any proof was accepted. A result counts as settled only because
+Lean checks every step of the proof.
+
+Maintained by Yigit Efe Oktar. Results added December 2026.

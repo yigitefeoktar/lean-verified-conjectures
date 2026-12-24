@@ -1,0 +1,26 @@
+import MathsFactory
+
+/-!
+Run `lake env lean Verify.lean` after `lake build`.
+
+Each line restates one OEIS claim exactly as it is defined in the matching `Statement.lean`,
+and Lean accepts the proof. `#print axioms` should list only `propext`, `Classical.choice` and
+`Quot.sound`, the standard axioms of Lean and Mathlib. It must not list `sorryAx`, which would
+mean an unfinished proof.
+-/
+
+theorem A394343_proved : MathsFactory.OeisA394343.Claim := MathsFactory.OeisA394343.proof
+theorem A375485_proved : MathsFactory.OeisA375485.Claim := MathsFactory.OeisA375485.proof
+theorem A377464_proved : MathsFactory.OeisA377464.Claim := MathsFactory.OeisA377464.proof
+theorem A383776_proved : MathsFactory.OeisA383776.Claim := MathsFactory.OeisA383776.proof
+theorem A387911_proved : MathsFactory.OeisA387911.Claim := MathsFactory.OeisA387911.proof
+/-- A second, independently written proof of the A387911 claim. -/
+theorem A387911_proved_again : MathsFactory.OeisA387911.Claim :=
+  MathsFactory.OeisA387911.claude_claim
+
+#print axioms A394343_proved
+#print axioms A375485_proved
+#print axioms A377464_proved
+#print axioms A383776_proved
+#print axioms A387911_proved
+#print axioms A387911_proved_again
