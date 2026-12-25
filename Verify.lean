@@ -17,6 +17,7 @@ theorem A387911_proved : MathsFactory.OeisA387911.Claim := MathsFactory.OeisA387
 /-- A second, independently written proof of the A387911 claim. -/
 theorem A387911_proved_again : MathsFactory.OeisA387911.Claim :=
   MathsFactory.OeisA387911.claude_claim
+theorem A395426_proved : MathsFactory.OeisA395426.Claim := MathsFactory.OeisA395426.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -24,3 +25,4 @@ theorem A387911_proved_again : MathsFactory.OeisA387911.Claim :=
 #print axioms A383776_proved
 #print axioms A387911_proved
 #print axioms A387911_proved_again
+#print axioms A395426_proved

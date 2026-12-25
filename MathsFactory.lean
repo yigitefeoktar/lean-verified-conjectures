@@ -4,3 +4,4 @@ import MathsFactory.OeisA377464.Proof
 import MathsFactory.OeisA383776.Proof
 import MathsFactory.OeisA387911.Proof
 import MathsFactory.OeisA387911.ClaudeCount
+import MathsFactory.OeisA395426.Proof
