@@ -8,3 +8,4 @@ import MathsFactory.OeisA395426.Proof
 import MathsFactory.OeisA241807.Proof
 import MathsFactory.OeisA328881.Proof
 import MathsFactory.OeisA372313.Proof
+import MathsFactory.OeisA384162.Proof
