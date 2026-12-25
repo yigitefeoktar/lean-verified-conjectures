@@ -27,6 +27,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A378145](https://oeis.org/A378145) | "Conjecture: Sum_{i=0..n-k} binomial(i+m-1, i) * T(n, i+k) = T(n+m, m+k) for m > 0. Conjecture: Sum_{k=0..n} (1 + floor(k/2)) * T(n, k) = A000108(n+1)." | Proved | [proofs/A378145.md](proofs/A378145.md) |
 | [A378277](https://oeis.org/A378277) | "Conjecture: Alt. row sums of the harmonic triangle are Fibonacci(n-2) / Fibonacci(n+1), where Fibonacci(-1) = 1." | Proved | [proofs/A378277.md](proofs/A378277.md) |
 | [A386776](https://oeis.org/A386776) | "Are there any composite n with a(n) = 2?" | Proved | [proofs/A386776.md](proofs/A386776.md) |
+| [A395419](https://oeis.org/A395419) | "It appears that the even terms are twice A383268." | Proved | [proofs/A395419.md](proofs/A395419.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.

@@ -18,3 +18,4 @@ import MathsFactory.OeisA377278.Proof
 import MathsFactory.OeisA378145.Proof
 import MathsFactory.OeisA378277.Proof
 import MathsFactory.OeisA386776.Proof
+import MathsFactory.OeisA395419.Proof
