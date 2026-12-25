@@ -19,6 +19,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A372313](https://oeis.org/A372313) | "Conjecture: if A(n,1) is congruent to 33 (mod 100), then all terms on the n-th row are congruent to 33 (mod 100)." | Proved | [proofs/A372313.md](proofs/A372313.md) |
 | [A384162](https://oeis.org/A384162) | "Conjecture: a(n) = n * A342168(n-1)." | Disproved (fails at n = 2) | [proofs/A384162.md](proofs/A384162.md) |
 | [A391598](https://oeis.org/A391598) | "Are there any such primes that occur for more than one (x,y) pair?" | Proved | [proofs/A391598.md](proofs/A391598.md) |
+| [A392210](https://oeis.org/A392210) | "It appears that a(2*n-1) is even for n > 1." | Proved | [proofs/A392210.md](proofs/A392210.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
