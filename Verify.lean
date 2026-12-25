@@ -29,6 +29,7 @@ theorem A386623_proved : MathsFactory.OeisA386623.Claim := MathsFactory.OeisA386
 theorem A398180_disproved : ¬ MathsFactory.OeisA398180.Claim := MathsFactory.OeisA398180.proof
 theorem A391636_proved : MathsFactory.OeisA391636.Claim := MathsFactory.OeisA391636.proof
 theorem A377278_proved : MathsFactory.OeisA377278.Claim := MathsFactory.OeisA377278.proof
+theorem A378145_proved : MathsFactory.OeisA378145.Claim := MathsFactory.OeisA378145.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -47,3 +48,4 @@ theorem A377278_proved : MathsFactory.OeisA377278.Claim := MathsFactory.OeisA377
 #print axioms A398180_disproved
 #print axioms A391636_proved
 #print axioms A377278_proved
+#print axioms A378145_proved

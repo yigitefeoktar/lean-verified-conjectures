@@ -24,6 +24,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A398180](https://oeis.org/A398180) | "A193657(n) = row sums of row n" | Disproved | [proofs/A398180.md](proofs/A398180.md) |
 | [A391636](https://oeis.org/A391636) | "Are there any terms that are not of the form 36*10^j or 1314*10^j, with j >= 0?" | Proved | [proofs/A391636.md](proofs/A391636.md) |
 | [A377278](https://oeis.org/A377278) | "Conjecture: Row sums of the harmonic triangle are A204243(n) / A005329(n)." | Proved | [proofs/A377278.md](proofs/A377278.md) |
+| [A378145](https://oeis.org/A378145) | "Conjecture: Sum_{i=0..n-k} binomial(i+m-1, i) * T(n, i+k) = T(n+m, m+k) for m > 0. Conjecture: Sum_{k=0..n} (1 + floor(k/2)) * T(n, k) = A000108(n+1)." | Proved | [proofs/A378145.md](proofs/A378145.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
