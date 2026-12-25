@@ -29,6 +29,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A386776](https://oeis.org/A386776) | "Are there any composite n with a(n) = 2?" | Proved | [proofs/A386776.md](proofs/A386776.md) |
 | [A395419](https://oeis.org/A395419) | "It appears that the even terms are twice A383268." | Proved | [proofs/A395419.md](proofs/A395419.md) |
 | [A401105](https://oeis.org/A401105) | "Questions: 1) Does every odd prime appear in at least one pair in this sequence?" | Disproved | [proofs/A401105.md](proofs/A401105.md) |
+| [A384233](https://oeis.org/A384233) | "Conjecture: T(n,2) = A061345(n)." | Proved | [proofs/A384233.md](proofs/A384233.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
