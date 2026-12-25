@@ -7,3 +7,4 @@ import MathsFactory.OeisA387911.ClaudeCount
 import MathsFactory.OeisA395426.Proof
 import MathsFactory.OeisA241807.Proof
 import MathsFactory.OeisA328881.Proof
+import MathsFactory.OeisA372313.Proof

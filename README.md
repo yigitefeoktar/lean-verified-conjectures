@@ -16,6 +16,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A395426](https://oeis.org/A395426) | "It appears that T(n,k) = 2^(n*k) - 2^(n*(k-1)) - 2^((n-1)*k) + 2^((n-1)*(k-1)) + 1." | Proved | [proofs/A395426.md](proofs/A395426.md) |
 | [A241807](https://oeis.org/A241807) | "a(n) = A014206(n)/period 16: repeat 2, 4, 4, 2, 2, 16, 4, 2, 2, 4, 4, 2, 2, 8, 4, 2 (conjectured)." | Proved | [proofs/A241807.md](proofs/A241807.md) |
 | [A328881](https://oeis.org/A328881) | "It appears that, when odd, a(n) is never a multiple of 5." | Proved | [proofs/A328881.md](proofs/A328881.md) |
+| [A372313](https://oeis.org/A372313) | "Conjecture: if A(n,1) is congruent to 33 (mod 100), then all terms on the n-th row are congruent to 33 (mod 100)." | Proved | [proofs/A372313.md](proofs/A372313.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
