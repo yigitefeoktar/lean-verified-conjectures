@@ -12,3 +12,4 @@ import MathsFactory.OeisA384162.Proof
 import MathsFactory.OeisA391598.Proof
 import MathsFactory.OeisA392210.Proof
 import MathsFactory.OeisA386623.Proof
+import MathsFactory.OeisA398180.Proof

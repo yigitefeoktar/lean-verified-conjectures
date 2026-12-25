@@ -21,6 +21,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A391598](https://oeis.org/A391598) | "Are there any such primes that occur for more than one (x,y) pair?" | Proved | [proofs/A391598.md](proofs/A391598.md) |
 | [A392210](https://oeis.org/A392210) | "It appears that a(2*n-1) is even for n > 1." | Proved | [proofs/A392210.md](proofs/A392210.md) |
 | [A386623](https://oeis.org/A386623) | "a(1) = 1 and a(7) = 1925 have k - A224787(k) = 1.  Are there any others?" | Proved | [proofs/A386623.md](proofs/A386623.md) |
+| [A398180](https://oeis.org/A398180) | "A193657(n) = row sums of row n" | Disproved | [proofs/A398180.md](proofs/A398180.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
