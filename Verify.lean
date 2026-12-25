@@ -18,6 +18,7 @@ theorem A387911_proved : MathsFactory.OeisA387911.Claim := MathsFactory.OeisA387
 theorem A387911_proved_again : MathsFactory.OeisA387911.Claim :=
   MathsFactory.OeisA387911.claude_claim
 theorem A395426_proved : MathsFactory.OeisA395426.Claim := MathsFactory.OeisA395426.proof
+theorem A241807_proved : MathsFactory.OeisA241807.Claim := MathsFactory.OeisA241807.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -26,3 +27,4 @@ theorem A395426_proved : MathsFactory.OeisA395426.Claim := MathsFactory.OeisA395
 #print axioms A387911_proved
 #print axioms A387911_proved_again
 #print axioms A395426_proved
+#print axioms A241807_proved

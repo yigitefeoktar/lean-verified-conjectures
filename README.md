@@ -14,6 +14,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A383776](https://oeis.org/A383776) | "It appears that for n >= 2 a(n-2) is the number of lattice points in the n-dimensional lattice polytope defined … by the equations x_i >= 0 for every i, sum_i x_i <= n and x_1 + x_2 <= 2." | Proved | [proofs/A383776.md](proofs/A383776.md) |
 | [A387911](https://oeis.org/A387911) | "It appears that for n > 1 the number of n-digit terms is A229127(n)." | Proved | [proofs/A387911.md](proofs/A387911.md) |
 | [A395426](https://oeis.org/A395426) | "It appears that T(n,k) = 2^(n*k) - 2^(n*(k-1)) - 2^((n-1)*k) + 2^((n-1)*(k-1)) + 1." | Proved | [proofs/A395426.md](proofs/A395426.md) |
+| [A241807](https://oeis.org/A241807) | "a(n) = A014206(n)/period 16: repeat 2, 4, 4, 2, 2, 16, 4, 2, 2, 4, 4, 2, 2, 8, 4, 2 (conjectured)." | Proved | [proofs/A241807.md](proofs/A241807.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
