@@ -60,6 +60,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A372438](https://oeis.org/A372438) | "Are there any squarefree terms > 6?" | Proved | [proofs/A372438.md](proofs/A372438.md) |
 | [A372966](https://oeis.org/A372966) | "Apparently, a(n) == 1 (mod 240)." | Proved | [proofs/A372966.md](proofs/A372966.md) |
 | [A374318](https://oeis.org/A374318) | "Apparently, the sequence only contains 0's, 1's and 2's. Empirically, a(n) = 1 iff n belongs to A042963." | Proved | [proofs/A374318.md](proofs/A374318.md) |
+| [A381079](https://oeis.org/A381079) | "Are there only 4 zeros?" | Proved | [proofs/A381079.md](proofs/A381079.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
