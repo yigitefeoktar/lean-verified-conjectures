@@ -33,3 +33,4 @@ import MathsFactory.OeisA340317.Proof
 import MathsFactory.OeisA384488.Proof
 import MathsFactory.OeisA316312.Proof
 import MathsFactory.OeisA385008.Proof
+import MathsFactory.OeisA386245.Proof

@@ -42,6 +42,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A384488](https://oeis.org/A384488) | "Presumably, all odd terms are in A000466." | Proved | [proofs/A384488.md](proofs/A384488.md) |
 | [A316312](https://oeis.org/A316312) | "Is it true that if k is a term then 100 * k is a term?" | Proved | [proofs/A316312.md](proofs/A316312.md) |
 | [A385008](https://oeis.org/A385008) | "Terms <= 2500000 are 2, 3 or 4 (mod 6). Are there any terms from a different residue class?" | Disproved | [proofs/A385008.md](proofs/A385008.md) |
+| [A386245](https://oeis.org/A386245) | "Is this sequence disjoint from A386246?" | Disproved | [proofs/A386245.md](proofs/A386245.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
