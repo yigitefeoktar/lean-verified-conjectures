@@ -38,6 +38,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A380912](https://oeis.org/A380912) | "It appears that this triangle is made of the even rows of A089942." | Proved | [proofs/A380912.md](proofs/A380912.md) |
 | [A230032](https://oeis.org/A230032) | "Is it true that 6 divides each term of the sequence?" | Disproved | [proofs/A230032.md](proofs/A230032.md) |
 | [A401680](https://oeis.org/A401680) | "Replacing the condition a(k) < n-k <= 3*a(k) by 0 < n-k <= 2*a(k) gives A006949(n) for n >= 1 (checked for n <= 10^6; A006949 has offset 0 with a(0) = 1)." | Proved | [proofs/A401680.md](proofs/A401680.md) |
+| [A340317](https://oeis.org/A340317) | "It looks like the n's, where a(n) is nonzero, are in A013929 and the n's, where a(n) = 0, are squarefree numbers (A005117)." | Proved | [proofs/A340317.md](proofs/A340317.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.

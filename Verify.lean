@@ -43,6 +43,7 @@ theorem A401850_proved : MathsFactory.OeisA401850.Claim := MathsFactory.OeisA401
 theorem A380912_proved : MathsFactory.OeisA380912.Claim := MathsFactory.OeisA380912.proof
 theorem A230032_disproved : ¬ MathsFactory.OeisA230032.Claim := MathsFactory.OeisA230032.proof
 theorem A401680_proved : MathsFactory.OeisA401680.Claim := MathsFactory.OeisA401680.proof
+theorem A340317_proved : MathsFactory.OeisA340317.Claim := MathsFactory.OeisA340317.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -75,3 +76,4 @@ theorem A401680_proved : MathsFactory.OeisA401680.Claim := MathsFactory.OeisA401
 #print axioms A380912_proved
 #print axioms A230032_disproved
 #print axioms A401680_proved
+#print axioms A340317_proved
