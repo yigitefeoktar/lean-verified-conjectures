@@ -63,6 +63,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A381079](https://oeis.org/A381079) | "Are there only 4 zeros?" | Proved | [proofs/A381079.md](proofs/A381079.md) |
 | [A381699](https://oeis.org/A381699) | "Question: if n is even, but not a multiple of 10, is there always a multiple k*n for which the last digit is the only even digit?" | Proved | [proofs/A381699.md](proofs/A381699.md) |
 | [A384337](https://oeis.org/A384337) | "Are there any terms divisible by 4?" | Proved | [proofs/A384337.md](proofs/A384337.md) |
+| [A394710](https://oeis.org/A394710) | "12 seems to be the only number, for which the sum of d(divisors of n), number of divisors, is equal to the number itself." | Proved | [proofs/A394710.md](proofs/A394710.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
