@@ -55,6 +55,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A337385](https://oeis.org/A337385) | "Apparently, all terms are divisible by 255255 = 3*5*7*11*13*17." | Disproved | [proofs/A337385.md](proofs/A337385.md) |
 | [A341691](https://oeis.org/A341691) | "Apparently, a(n) = n - a(n - A006519(n))." | Proved | [proofs/A341691.md](proofs/A341691.md) |
 | [A343752](https://oeis.org/A343752) | "Apparently, a(n) = n iff n belongs to A000217." | Proved | [proofs/A343752.md](proofs/A343752.md) |
+| [A365661](https://oeis.org/A365661) | "Are there only two zeros in the whole triangle?" | Proved | [proofs/A365661.md](proofs/A365661.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
