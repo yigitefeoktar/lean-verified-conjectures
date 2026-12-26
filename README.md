@@ -51,6 +51,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A303548](https://oeis.org/A303548) | "Apparently, a(2 * n) = 2 * a(n)." | Proved | [proofs/A303548.md](proofs/A303548.md) |
 | [A328567](https://oeis.org/A328567) | "Apparently, a(n)/n = 2^(1+A070940(n)) - 1." | Proved | [proofs/A328567.md](proofs/A328567.md) |
 | [A329885](https://oeis.org/A329885) | "This differs from A051903 at n = 2, 4, 8, 12, 16, 24, 48, 80, 240. Are there any other such n?" | Proved | [proofs/A329885.md](proofs/A329885.md) |
+| [A332011](https://oeis.org/A332011) | "Apparently, a(n) = 0 iff n = 0 or n belongs to A112714." | Proved | [proofs/A332011.md](proofs/A332011.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
