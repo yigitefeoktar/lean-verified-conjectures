@@ -35,3 +35,4 @@ import MathsFactory.OeisA316312.Proof
 import MathsFactory.OeisA385008.Proof
 import MathsFactory.OeisA386245.Proof
 import MathsFactory.OeisA225065.Proof
+import MathsFactory.OeisA062400.Proof
