@@ -40,6 +40,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A401680](https://oeis.org/A401680) | "Replacing the condition a(k) < n-k <= 3*a(k) by 0 < n-k <= 2*a(k) gives A006949(n) for n >= 1 (checked for n <= 10^6; A006949 has offset 0 with a(0) = 1)." | Proved | [proofs/A401680.md](proofs/A401680.md) |
 | [A340317](https://oeis.org/A340317) | "It looks like the n's, where a(n) is nonzero, are in A013929 and the n's, where a(n) = 0, are squarefree numbers (A005117)." | Proved | [proofs/A340317.md](proofs/A340317.md) |
 | [A384488](https://oeis.org/A384488) | "Presumably, all odd terms are in A000466." | Proved | [proofs/A384488.md](proofs/A384488.md) |
+| [A316312](https://oeis.org/A316312) | "Is it true that if k is a term then 100 * k is a term?" | Proved | [proofs/A316312.md](proofs/A316312.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
