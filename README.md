@@ -34,6 +34,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A392001](https://oeis.org/A392001) | "Apparently A045979 \ {1, 13} is a subsequence." | Disproved | [proofs/A392001.md](proofs/A392001.md) |
 | [A376082](https://oeis.org/A376082) | "Apparently, a(2*k) = A001175(k), for k >= 1." | Proved | [proofs/A376082.md](proofs/A376082.md) |
 | [A401709](https://oeis.org/A401709) | "Apparently, A306682(n)\|a(n), for all n." | Proved | [proofs/A401709.md](proofs/A401709.md) |
+| [A401850](https://oeis.org/A401850) | "Empirically, all terms are divisible by 8 (verified for n <= 250)." | Proved | [proofs/A401850.md](proofs/A401850.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
