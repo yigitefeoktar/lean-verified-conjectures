@@ -50,3 +50,4 @@ import MathsFactory.OeisA365661.Proof
 import MathsFactory.OeisA365849.Proof
 import MathsFactory.OeisA372438.Proof
 import MathsFactory.OeisA372966.Proof
+import MathsFactory.OeisA374318.Proof
