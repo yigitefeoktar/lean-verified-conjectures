@@ -54,6 +54,7 @@ theorem A070797_proved : MathsFactory.OeisA070797.Claim := MathsFactory.OeisA070
 theorem A145265_proved : MathsFactory.OeisA145265.Claim := MathsFactory.OeisA145265.proof
 theorem A236532_proved : MathsFactory.OeisA236532.Claim := MathsFactory.OeisA236532.proof
 theorem A303548_proved : MathsFactory.OeisA303548.Claim := MathsFactory.OeisA303548.proof
+theorem A328567_proved : MathsFactory.OeisA328567.Claim := MathsFactory.OeisA328567.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -97,3 +98,4 @@ theorem A303548_proved : MathsFactory.OeisA303548.Claim := MathsFactory.OeisA303
 #print axioms A145265_proved
 #print axioms A236532_proved
 #print axioms A303548_proved
+#print axioms A328567_proved

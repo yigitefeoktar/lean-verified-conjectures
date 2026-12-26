@@ -49,6 +49,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A145265](https://oeis.org/A145265) | "Does this sequence contain all of those and only those, positive integers that are congruent to 0, 1, 4, 5, 8, 15 (mod 18)?" | Proved | [proofs/A145265.md](proofs/A145265.md) |
 | [A236532](https://oeis.org/A236532) | "It appears that the least m such that T(m, n) = n-1 is given by A103505(n) for n>= 1." | Proved | [proofs/A236532.md](proofs/A236532.md) |
 | [A303548](https://oeis.org/A303548) | "Apparently, a(2 * n) = 2 * a(n)." | Proved | [proofs/A303548.md](proofs/A303548.md) |
+| [A328567](https://oeis.org/A328567) | "Apparently, a(n)/n = 2^(1+A070940(n)) - 1." | Proved | [proofs/A328567.md](proofs/A328567.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
