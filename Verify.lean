@@ -36,6 +36,7 @@ theorem A395419_proved : MathsFactory.OeisA395419.Claim := MathsFactory.OeisA395
 theorem A401105_disproved : ¬ MathsFactory.OeisA401105.Claim := MathsFactory.OeisA401105.proof
 theorem A384233_proved : MathsFactory.OeisA384233.Claim := MathsFactory.OeisA384233.proof
 theorem A387914_proved : MathsFactory.OeisA387914.Claim := MathsFactory.OeisA387914.proof
+theorem A392001_disproved : ¬ MathsFactory.OeisA392001.Claim := MathsFactory.OeisA392001.proof
 
 #print axioms A394343_proved
 #print axioms A375485_proved
@@ -61,3 +62,4 @@ theorem A387914_proved : MathsFactory.OeisA387914.Claim := MathsFactory.OeisA387
 #print axioms A401105_disproved
 #print axioms A384233_proved
 #print axioms A387914_proved
+#print axioms A392001_disproved

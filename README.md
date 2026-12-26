@@ -31,6 +31,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A401105](https://oeis.org/A401105) | "Questions: 1) Does every odd prime appear in at least one pair in this sequence?" | Disproved | [proofs/A401105.md](proofs/A401105.md) |
 | [A384233](https://oeis.org/A384233) | "Conjecture: T(n,2) = A061345(n)." | Proved | [proofs/A384233.md](proofs/A384233.md) |
 | [A387914](https://oeis.org/A387914) | "When n+1 >= 5 is prime, a(n) seems to be divisible by n+1." | Proved | [proofs/A387914.md](proofs/A387914.md) |
+| [A392001](https://oeis.org/A392001) | "Apparently A045979 \ {1, 13} is a subsequence." | Disproved | [proofs/A392001.md](proofs/A392001.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
