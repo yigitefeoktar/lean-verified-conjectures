@@ -52,6 +52,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A328567](https://oeis.org/A328567) | "Apparently, a(n)/n = 2^(1+A070940(n)) - 1." | Proved | [proofs/A328567.md](proofs/A328567.md) |
 | [A329885](https://oeis.org/A329885) | "This differs from A051903 at n = 2, 4, 8, 12, 16, 24, 48, 80, 240. Are there any other such n?" | Proved | [proofs/A329885.md](proofs/A329885.md) |
 | [A332011](https://oeis.org/A332011) | "Apparently, a(n) = 0 iff n = 0 or n belongs to A112714." | Proved | [proofs/A332011.md](proofs/A332011.md) |
+| [A337385](https://oeis.org/A337385) | "Apparently, all terms are divisible by 255255 = 3*5*7*11*13*17." | Disproved | [proofs/A337385.md](proofs/A337385.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
