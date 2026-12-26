@@ -21,3 +21,4 @@ import MathsFactory.OeisA386776.Proof
 import MathsFactory.OeisA395419.Proof
 import MathsFactory.OeisA401105.Proof
 import MathsFactory.OeisA384233.Proof
+import MathsFactory.OeisA387914.Proof
