@@ -58,6 +58,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A365661](https://oeis.org/A365661) | "Are there only two zeros in the whole triangle?" | Proved | [proofs/A365661.md](proofs/A365661.md) |
 | [A365849](https://oeis.org/A365849) | "Apparently, a(n) == 1 (mod 36) for n >= 2." | Proved | [proofs/A365849.md](proofs/A365849.md) |
 | [A372438](https://oeis.org/A372438) | "Are there any squarefree terms > 6?" | Proved | [proofs/A372438.md](proofs/A372438.md) |
+| [A372966](https://oeis.org/A372966) | "Apparently, a(n) == 1 (mod 240)." | Proved | [proofs/A372966.md](proofs/A372966.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
