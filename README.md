@@ -48,6 +48,7 @@ Mathlib. A result is listed here only when Lean accepts the whole proof.
 | [A070797](https://oeis.org/A070797) | "It appears that the first differences of this sequence are always a multiple of 9." | Proved | [proofs/A070797.md](proofs/A070797.md) |
 | [A145265](https://oeis.org/A145265) | "Does this sequence contain all of those and only those, positive integers that are congruent to 0, 1, 4, 5, 8, 15 (mod 18)?" | Proved | [proofs/A145265.md](proofs/A145265.md) |
 | [A236532](https://oeis.org/A236532) | "It appears that the least m such that T(m, n) = n-1 is given by A103505(n) for n>= 1." | Proved | [proofs/A236532.md](proofs/A236532.md) |
+| [A303548](https://oeis.org/A303548) | "Apparently, a(2 * n) = 2 * a(n)." | Proved | [proofs/A303548.md](proofs/A303548.md) |
 
 Each proof document gives the argument in ordinary mathematical language, then explains how
 the Lean files state and prove it.
