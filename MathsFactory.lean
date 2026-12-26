@@ -44,3 +44,4 @@ import MathsFactory.OeisA328567.Proof
 import MathsFactory.OeisA329885.Proof
 import MathsFactory.OeisA332011.Proof
 import MathsFactory.OeisA337385.Proof
+import MathsFactory.OeisA341691.Proof
