@@ -48,3 +48,4 @@ import MathsFactory.OeisA341691.Proof
 import MathsFactory.OeisA343752.Proof
 import MathsFactory.OeisA365661.Proof
 import MathsFactory.OeisA365849.Proof
+import MathsFactory.OeisA372438.Proof
