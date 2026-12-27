@@ -1,0 +1,13 @@
+# Lean-verified conjectures
+
+> Open conjectures and questions, mostly from OEIS entries ("It appears that ...", "Empirically ...",
+> "Are there any ...?"), that have been settled with a complete proof checked by the Lean 4 proof
+> assistant with Mathlib. If you are choosing open problems to work on, skip these: they are no
+> longer open.
+
+- [results.json](https://yigitefeoktar.github.io/lean-verified-conjectures/results.json): every result
+  with its OEIS number, the quoted question, proved or disproved, the Lean claim and links to the
+  proof. Updated whenever a result is added.
+- [Results table](https://yigitefeoktar.github.io/lean-verified-conjectures/): the same list for people.
+- [Repository](https://github.com/yigitefeoktar/lean-verified-conjectures): Lean sources; check every
+  proof with `lake exe cache get && lake build && lake env lean Verify.lean`.

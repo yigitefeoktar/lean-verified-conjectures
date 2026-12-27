@@ -1,0 +1,15 @@
+title: Lean-verified conjectures
+description: Open OEIS conjectures settled with complete proofs checked by the Lean 4 proof assistant
+url: https://yigitefeoktar.github.io
+baseurl: /lean-verified-conjectures
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - tools
+  - lakefile.toml
+  - lake-manifest.json
+  - lean-toolchain
+  - CITATION.cff
+  - .lake

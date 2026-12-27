@@ -4,6 +4,11 @@ Small open conjectures, mostly observations that OEIS entries list as empirical 
 or "It appears that …"), settled for all n and checked by the Lean 4 proof assistant with
 Mathlib. A result is listed here only when Lean accepts the whole proof.
 
+**Choosing open problems to work on?** Every result below is also listed in
+[`results.json`](results.json), with the OEIS number, the quoted question, the outcome and the
+Lean claim, so that people and automated tools can skip problems that are already settled. The
+same list is on the website: <https://yigitefeoktar.github.io/lean-verified-conjectures/>.
+
 ## Results
 
 | OEIS | Observation (quoted from the entry) | Result | Proof |
@@ -105,3 +110,9 @@ model from the other, before any proof was accepted. A result counts as settled 
 Lean checks every step of the proof.
 
 Maintained by Yigit Efe Oktar. Results added December 2026.
+
+## License and citation
+
+The Lean files and documents are released under the [Apache License 2.0](LICENSE), the same
+license as Mathlib. To refer to these results, use the citation details in
+[`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button shows them).

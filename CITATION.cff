@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or refer to these results, please cite this repository."
+title: "Lean-verified conjectures"
+abstract: >-
+  Open conjectures and questions from OEIS entries, settled with complete proofs that are
+  checked by the Lean 4 proof assistant with Mathlib. The proofs were found with AI assistance
+  (OpenAI GPT-6.3 Astra and Anthropic Claude Opus 5.5). Each result comes with the formal Lean
+  statement, the Lean proof, and a proof write-up in ordinary mathematical language.
+type: software
+authors:
+  - given-names: "Yigit Efe"
+    family-names: "Oktar"
+repository-code: "https://github.com/yigitefeoktar/lean-verified-conjectures"
+url: "https://yigitefeoktar.github.io/lean-verified-conjectures"
+license: Apache-2.0
+keywords:
+  - OEIS
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - conjectures
+  - integer sequences
+  - AI for mathematics
