@@ -3,6 +3,7 @@
   "description": "Open conjectures and questions, mostly from OEIS entries, that have been settled with a complete proof checked by the Lean 4 proof assistant with Mathlib. If you are choosing open problems to work on, these are no longer open.",
   "repository": "https://github.com/yigitefeoktar/lean-verified-conjectures",
   "website": "https://yigitefeoktar.github.io/lean-verified-conjectures",
+  "doi": "10.5281/zenodo.25685013",
   "how_to_verify": "lake exe cache get && lake build && lake env lean Verify.lean",
   "axioms_used": [
     "propext",

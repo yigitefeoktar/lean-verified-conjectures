@@ -10,6 +10,7 @@ type: software
 authors:
   - given-names: "Yigit Efe"
     family-names: "Oktar"
+doi: "10.5281/zenodo.25685013"
 repository-code: "https://github.com/yigitefeoktar/lean-verified-conjectures"
 url: "https://yigitefeoktar.github.io/lean-verified-conjectures"
 license: Apache-2.0

@@ -1,5 +1,7 @@
 # Lean-verified conjectures
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25685013.svg)](https://doi.org/10.5281/zenodo.25685013)
+
 Small open conjectures, mostly observations that OEIS entries list as empirical ("Empirically …"
 or "It appears that …"), settled for all n and checked by the Lean 4 proof assistant with
 Mathlib. A result is listed here only when Lean accepts the whole proof.
@@ -115,4 +117,6 @@ Maintained by Yigit Efe Oktar. Results added December 2026.
 
 The Lean files and documents are released under the [Apache License 2.0](LICENSE), the same
 license as Mathlib. To refer to these results, use the citation details in
-[`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button shows them).
+[`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button shows them). Every
+release is archived on Zenodo: [doi:10.5281/zenodo.25685013](https://doi.org/10.5281/zenodo.25685013)
+always points to the latest version.

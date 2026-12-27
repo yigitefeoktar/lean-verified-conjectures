@@ -66,6 +66,7 @@ def main() -> None:
                         "Mathlib. If you are choosing open problems to work on, these are no longer open."),
         "repository": REPO,
         "website": SITE,
+        "doi": "10.5281/zenodo.25685013",
         "how_to_verify": "lake exe cache get && lake build && lake env lean Verify.lean",
         "axioms_used": ["propext", "Classical.choice", "Quot.sound"],
         "count": len(results),
