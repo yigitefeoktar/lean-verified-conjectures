@@ -11,3 +11,5 @@
 - [Results table](https://yigitefeoktar.github.io/lean-verified-conjectures/): the same list for people.
 - [Repository](https://github.com/yigitefeoktar/lean-verified-conjectures): Lean sources; check every
   proof with `lake exe cache get && lake build && lake env lean Verify.lean`.
+- [Maths Factory](https://github.com/yigitefeoktar/maths-factory): the shared research setup these
+  results came from, with every problem it has worked on or is working on.

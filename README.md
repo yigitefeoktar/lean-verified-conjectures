@@ -106,9 +106,10 @@ namespace `MathsFactory` comes from the research setup the proofs were made in.)
 ## How these proofs were made
 
 The proofs were found with AI assistance, using OpenAI GPT-6.3 Astra and Anthropic Claude
-Opus 5.5 models in a research setup that targets little-known open problems. Each formal
-statement was written by a model from one company and checked against the OEIS entry by a
-model from the other, before any proof was accepted. A result counts as settled only because
+Opus 5.5 models in [Maths Factory](https://github.com/yigitefeoktar/maths-factory), a shared
+research setup that targets little-known open problems. Each formal statement was written by a
+model from one company and checked against the OEIS entry by a model from the other, before any
+proof was accepted. A result counts as settled only because
 Lean checks every step of the proof.
 
 Maintained by Yigit Efe Oktar. Results added December 2026.
