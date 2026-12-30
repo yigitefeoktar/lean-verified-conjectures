@@ -6,6 +6,8 @@ abstract: >-
   checked by the Lean 4 proof assistant with Mathlib. The proofs were found with AI assistance
   (OpenAI GPT-6.3 Astra and Anthropic Claude Opus 5.5). Each result comes with the formal Lean
   statement, the Lean proof, and a proof write-up in ordinary mathematical language.
+  Of the 56 results, 19 were settled by others first; they are listed separately, with the
+  earlier work credited, and results.json marks them with new_result false.
 type: software
 authors:
   - given-names: "Yigit Efe"
