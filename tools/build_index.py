@@ -33,7 +33,10 @@ def lean_claim(statement: Path) -> str | None:
 
 def main() -> None:
     results = []
+    earlier = False  # rows below "## Proved elsewhere first" were settled by others before us
     for line in (ROOT / "README.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            earlier = line.strip() == "## Proved elsewhere first"
         m = ROW.match(line)
         if not m:
             continue
@@ -57,19 +60,23 @@ def main() -> None:
             "lean_proof": f"{REPO}/blob/main/{folder}/Proof.lean" if folder else None,
             "lean_claim": lean_claim(statement) if statement else None,
             "added": added_date(doc),
+            "new_result": not earlier,
+            "earlier_work": line.rstrip(" |").rsplit(" | ", 1)[1] if earlier else None,
         }
         results.append(entry)
     data = {
         "name": "Lean-verified conjectures",
         "description": ("Open conjectures and questions, mostly from OEIS entries, that have been "
                         "settled with a complete proof checked by the Lean 4 proof assistant with "
-                        "Mathlib. If you are choosing open problems to work on, these are no longer open."),
+                        "Mathlib. If you are choosing open problems to work on, these are no longer open. "
+                        "Entries with new_result false were settled by others first; earlier_work names them."),
         "repository": REPO,
         "website": SITE,
         "doi": "10.5281/zenodo.25685013",
         "how_to_verify": "lake exe cache get && lake build && lake env lean Verify.lean",
         "axioms_used": ["propext", "Classical.choice", "Quot.sound"],
         "count": len(results),
+        "new_results": sum(r["new_result"] for r in results),
         "proved": sum(r["result"] == "proved" for r in results),
         "disproved": sum(r["result"] == "disproved" for r in results),
         "results": sorted(results, key=lambda r: r["id"]),

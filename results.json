@@ -1,6 +1,6 @@
 {
   "name": "Lean-verified conjectures",
-  "description": "Open conjectures and questions, mostly from OEIS entries, that have been settled with a complete proof checked by the Lean 4 proof assistant with Mathlib. If you are choosing open problems to work on, these are no longer open.",
+  "description": "Open conjectures and questions, mostly from OEIS entries, that have been settled with a complete proof checked by the Lean 4 proof assistant with Mathlib. If you are choosing open problems to work on, these are no longer open. Entries with new_result false were settled by others first; earlier_work names them.",
   "repository": "https://github.com/yigitefeoktar/lean-verified-conjectures",
   "website": "https://yigitefeoktar.github.io/lean-verified-conjectures",
   "doi": "10.5281/zenodo.25685013",
@@ -11,6 +11,7 @@
     "Quot.sound"
   ],
   "count": 56,
+  "new_results": 37,
   "proved": 48,
   "disproved": 8,
   "results": [
@@ -25,7 +26,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA062400/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA062400/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (a n = 0 ↔ 25 ∣ n ∨ (16 ∣ n ∧ ¬ n ∣ 80))",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": false,
+      "earlier_work": "Frédéric Gaudin proved it in Lean, Zenodo record of 2026-11-27 ([link](https://zenodo.org/records/24589419))"
     },
     {
       "id": "A070797",
@@ -38,7 +41,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA070797/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA070797/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ m : ℕ, Nat.nth IsTerm (m + 1) ≡ Nat.nth IsTerm m [MOD 9]",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A145265",
@@ -51,7 +56,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA145265/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA145265/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (InSeq n ↔ n % 18 ∈ ({0, 1, 4, 5, 8, 15} : Finset ℕ))",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A225065",
@@ -64,7 +71,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA225065/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA225065/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  f 7 = 146 ∧ f 9 = 146 ∧ ∀ m n : ℕ, 1 ≤ m → m < n → f m = f n → m = 7 ∧ n = 9",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A230032",
@@ -77,7 +86,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA230032/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA230032/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 0 < n → InSeq n → 6 ∣ n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "wray-lee disproved it in Lean on 2026-11-29 (counterexample 3569485918) ([link](https://github.com/wray-lee/oeis-conjectures-lean/blob/4edde0a06b73a6033a1ceb0d79d87cf0a6b2d8cb/Proofs/A230032.lean))"
     },
     {
       "id": "A236532",
@@ -90,7 +101,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA236532/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA236532/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → IsLeast {m : ℕ | n ≤ m ∧ T m n = n - 1} (a103505 n)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A241807",
@@ -103,7 +116,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA241807/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA241807/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, a n * (period (n % 16) : ℤ) = (a014206 n : ℤ)",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": false,
+      "earlier_work": "Left to Solve had a Lean proof by 2026-12-16 ([link](https://github.com/lefttosolve2/open-math-agents/blob/031aff506f8412e412e551879d27b1ea0e3bdf38/proofs/oeis-a241807.lean))"
     },
     {
       "id": "A303548",
@@ -116,7 +131,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA303548/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA303548/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → a (2 * n) = 2 * a n",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A316312",
@@ -129,7 +146,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA316312/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA316312/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, IsTerm k → IsTerm (100 * k)",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A328567",
@@ -142,7 +161,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA328567/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA328567/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ n : ℕ, 1 ≤ n → a n = n * (2 ^ (1 + A070940 n) - 1)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A328881",
@@ -155,7 +176,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA328881/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA328881/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, Odd (a n) → ¬ (5 : ℤ) ∣ a n",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": false,
+      "earlier_work": "snapss-dev/discoveries published a written proof on 2026-11-11 (markprizmic1-source again on 2026-12-02) ([link](https://github.com/snapss-dev/discoveries/blob/044a89a9a65f8563cbbe3964ff2d7cc44233434f/new/mathematics/short-proofs-2/README.md))"
     },
     {
       "id": "A329885",
@@ -168,7 +191,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA329885/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA329885/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (a n ≠ A051903 n ↔ n ∈ ({2, 4, 8, 12, 16, 24, 48, 80, 240} : Finset ℕ))",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A332011",
@@ -181,7 +206,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA332011/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA332011/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, a n = 0 ↔ n = 0 ∨ InA112714 n",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A337385",
@@ -194,7 +221,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA337385/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA337385/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ k, InA337385 k → 255255 ∣ k",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": false,
+      "earlier_work": "snapss-dev/discoveries published the same counterexample 8562829275 on 2026-11-11 ([link](https://github.com/snapss-dev/discoveries/blob/044a89a9a65f8563cbbe3964ff2d7cc44233434f/new/mathematics/A337385/README.md))"
     },
     {
       "id": "A340317",
@@ -207,7 +236,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA340317/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA340317/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (a n ≠ 0 → ¬ Squarefree n) ∧ (a n = 0 → Squarefree n)",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A341691",
@@ -220,7 +251,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA341691/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA341691/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 0 < n → a n = n - a (n - A006519 n)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A343752",
@@ -233,7 +266,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA343752/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA343752/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (a n = n ↔ ∃ k : ℕ, A000217 k = n)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A365661",
@@ -246,7 +281,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA365661/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA365661/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n k : ℕ, k ≤ n → (T n k = 0 ↔ (n = 2 ∧ k = 1) ∨ (n = 4 ∧ k = 2))",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A365849",
@@ -259,7 +296,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA365849/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA365849/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ t : ℕ, IsTerm t → t ≠ 21 → t % 36 = 1",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A372313",
@@ -272,7 +311,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372313/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372313/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → A n 1 ≡ 33 [MOD 100] → ∀ k : ℕ, 1 ≤ k → A n k ≡ 33 [MOD 100]",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": false,
+      "earlier_work": "Left to Solve had a Lean proof by 2026-12-14 ([link](https://github.com/lefttosolve2/open-math-agents/blob/031aff506f8412e412e551879d27b1ea0e3bdf38/proofs/oeis-a372313.lean))"
     },
     {
       "id": "A372438",
@@ -285,7 +326,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372438/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372438/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 0 < n → Squarefree n → IsTerm n → n ≤ 6",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A372966",
@@ -298,7 +341,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372966/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA372966/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n →\n    ArithmeticFunction.sigma 4 (n ^ 2) ∣ ArithmeticFunction.sigma 8 (n ^ 2) ∧ a n % 240 = 1",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A374318",
@@ -311,7 +356,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA374318/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA374318/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  (∀ n : ℕ, a n = 0 ∨ a n = 1 ∨ a n = 2) ∧\n  (∀ n : ℕ, a n = 1 ↔ n % 4 = 1 ∨ n % 4 = 2)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": false,
+      "earlier_work": "Aaditya Sharma (AAdityaisme/open-math-problem) proved both claims in Lean, published 2026-12-24 ([link](https://github.com/AAdityaisme/open-math-problem/blob/9800e76b1113de4d74e84b69130f48e880121273/conjectures/light-bundle-b/RESULT.md))"
     },
     {
       "id": "A375485",
@@ -324,7 +371,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA375485/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA375485/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, ∃ c : ℕ, ∀ n : ℕ, 2 ^ k ≤ n → n < 2 ^ (k + 1) → a n + a (A054429 n) = c",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A376082",
@@ -337,7 +386,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA376082/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA376082/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, 1 ≤ k → a (2 * k) = pisano k",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A377278",
@@ -350,7 +401,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA377278/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA377278/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → rowSum n = (A204243 n : ℚ) / (A005329 n : ℚ)",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "Left to Solve had a Lean proof by 2026-12-18 ([link](https://github.com/lefttosolve2/open-math-agents/blob/031aff506f8412e412e551879d27b1ea0e3bdf38/proofs/oeis-a377278.lean))"
     },
     {
       "id": "A377464",
@@ -363,7 +416,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA377464/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA377464/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ m : ℕ, 3 ≤ weight m → weight m % 2 = 1 → a m % 2 = 1",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A378145",
@@ -376,7 +431,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA378145/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA378145/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  (∀ n k m : ℕ, k ≤ n → 0 < m →\n    ∑ i ∈ range (n - k + 1), (i + m - 1).choose i * T n (i + k) = T (n + m) (m + k)) ∧\n  (∀ n : ℕ, ∑ k ∈ range (n + 1), (1 + k / 2) * T n k = catalan (n + 1))",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "Left to Solve had a Lean proof by 2026-12-19 ([link](https://github.com/lefttosolve2/open-math-agents/blob/031aff506f8412e412e551879d27b1ea0e3bdf38/proofs/oeis-a378145.lean))"
     },
     {
       "id": "A378277",
@@ -389,7 +446,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA378277/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA378277/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → altRowSum n = fibExt ((n : ℤ) - 2) / (Nat.fib (n + 1) : ℚ)",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "TrureTuring proved it in Lean on 2026-09-08; Left to Solve also has a proof ([link](https://github.com/the-omega-institute/trureturing/blob/d7af67136d4478875778ac6e75eb5fbb8b3693a5/D5/S1/Recurrence/Parity/HarmonicTriangleAlternatingRowSums.lean))"
     },
     {
       "id": "A380912",
@@ -402,7 +461,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA380912/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA380912/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n k : ℕ, k ≤ 2 * n → (A089942 (2 * n) k : ℤ) = A380912 n k",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "markprizmic1-source/oeis-conjecture-proofs published a written proof on 2026-12-07 ([link](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/5a6237ba43cf5e807fddd6edf593c0e4d5586396/notes/dec2026b/A380912.md))"
     },
     {
       "id": "A381079",
@@ -415,7 +476,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA381079/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA381079/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (a n = 0 ↔ n = 2 ∨ n = 3 ∨ n = 6 ∨ n = 12)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A381699",
@@ -428,7 +491,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA381699/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA381699/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, Even n → ¬ 10 ∣ n → ∃ N : ℕ, n ∣ N ∧ OnlyLastEven N",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A383776",
@@ -441,7 +506,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA383776/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA383776/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, ∀ h : 2 ≤ n, ((latticePoints n h).ncard : ℚ) = a (n - 2)",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "new_result": false,
+      "earlier_work": "Malcolm McBratney published a written proof on Zenodo on 2026-12-20 ([link](https://zenodo.org/records/25439874))"
     },
     {
       "id": "A384162",
@@ -454,7 +521,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384162/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384162/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ n : ℕ, 1 ≤ n → (a n : ℚ) = n * A342168 (n - 1)",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": false,
+      "earlier_work": "umaia1234/agentic-conjectures refuted it at n = 2 in Lean on 2026-08-11 ([link](https://github.com/umaia1234/agentic-conjectures/blob/96ea0039d9dc3a1940b9d5ec1cbe616ed58d1da2/problems/oeis-a384162/README.md))"
     },
     {
       "id": "A384233",
@@ -467,7 +536,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384233/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384233/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → T n 2 = a061345 n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "Left to Solve has a Lean proof from 2026-11-28 ([link](https://github.com/lefttosolve2/open-math-agents/blob/031aff506f8412e412e551879d27b1ea0e3bdf38/proofs/oeis-a384233.lean))"
     },
     {
       "id": "A384337",
@@ -480,7 +551,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384337/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384337/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, InSeq k → ¬ 4 ∣ k",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A384488",
@@ -493,7 +566,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384488/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA384488/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, IsTerm k → Odd k → InA000466 k",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A385008",
@@ -506,7 +581,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA385008/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA385008/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, InSeq k → k % 6 = 2 ∨ k % 6 = 3 ∨ k % 6 = 4",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A386245",
@@ -519,7 +596,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386245/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386245/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ k : ℕ, InA386245 k → ¬ InA386246 k",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A386623",
@@ -532,7 +611,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386623/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386623/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∃ k : ℕ, 0 < k ∧ k ≠ 1 ∧ k ≠ 1925 ∧ (k : ℤ) - (A224787 k : ℤ) = 1",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A386776",
@@ -545,7 +626,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386776/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA386776/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ¬ ∃ n : ℕ, 1 < n ∧ ¬ n.Prime ∧ a n = 2",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A387911",
@@ -558,7 +641,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA387911/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA387911/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ n : ℕ, 1 < n → count n = 9 * 10 ^ (n - 1) - 9 ^ n",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A387914",
@@ -571,7 +656,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA387914/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA387914/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (n + 1).Prime → 5 ≤ n + 1 → ((n : ℤ) + 1) ∣ a n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "markprizmic1-source/oeis-conjecture-proofs published a written proof on 2026-12-07 ([link](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/5a6237ba43cf5e807fddd6edf593c0e4d5586396/notes/dec2026b/short_results_dec8d.md))"
     },
     {
       "id": "A391598",
@@ -584,7 +671,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA391598/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA391598/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ¬ ∃ p x y x' y' : ℕ, p.Prime ∧ 0 < y ∧ y < x ∧ 0 < y' ∧ y' < x' ∧ (x, y) ≠ (x', y') ∧\n    f x y = p ∧ f x' y' = p",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A391636",
@@ -597,7 +686,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA391636/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA391636/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ k : ℕ, 0 < k → (a088116 k = k ↔ ∃ j : ℕ, k = 36 * 10 ^ j ∨ k = 1314 * 10 ^ j)",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "Mingxuan Wang published a proof on Zenodo on 2026-12-19 ([link](https://zenodo.org/records/25418993))"
     },
     {
       "id": "A392001",
@@ -610,7 +701,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA392001/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA392001/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ m : ℕ, InA045979 m → m ≠ 1 → m ≠ 13 → InA392001 m",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A392210",
@@ -623,7 +716,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA392210/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA392210/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 < n → Even (a (2 * n - 1))",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": false,
+      "earlier_work": "TrureTuring proved it in Lean on 2026-09-24 ([link](https://github.com/the-omega-institute/trureturing/blob/d7af67136d4478875778ac6e75eb5fbb8b3693a5/D5/S1/Recurrence/Parity/NestedSquareOddEven.lean))"
     },
     {
       "id": "A394343",
@@ -636,7 +731,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA394343/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA394343/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ k : ℕ, 5 < k → IsTerm k → k % 6 = 2",
-      "added": "2026-12-24"
+      "added": "2026-12-24",
+      "new_result": false,
+      "earlier_work": "joaquinkeonimenendez-ops/oeis-conjecture-proofs proved it in Lean on 2026-12-11 ([link](https://github.com/joaquinkeonimenendez-ops/oeis-conjecture-proofs/blob/fffebe412b790c1975aedbf43c5109d9279bb3b0/Oeisproofs/A394343.lean))"
     },
     {
       "id": "A394710",
@@ -649,7 +746,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA394710/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA394710/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (properTauSum n = n ↔ n = 12)",
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A395419",
@@ -662,7 +761,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA395419/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA395419/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  {k : ℕ | InA395419 k ∧ Even k} = (fun m : ℕ => 2 * m) '' {m : ℕ | InA383268 m}",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": false,
+      "earlier_work": "markprizmic1-source/oeis-conjecture-proofs published a written proof on 2026-12-07 ([link](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/5a6237ba43cf5e807fddd6edf593c0e4d5586396/notes/dec2026b/A072987_A395419.md))"
     },
     {
       "id": "A395426",
@@ -675,7 +776,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA395426/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA395426/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n k : ℕ, 1 ≤ k → k ≤ n →\n    T n k + 2 ^ (n * (k - 1)) + 2 ^ ((n - 1) * k) =\n      2 ^ (n * k) + 2 ^ ((n - 1) * (k - 1)) + 1",
-      "added": "2026-12-25"
+      "added": "2026-12-25",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A398180",
@@ -688,7 +791,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA398180/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA398180/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  -- A000142 = diagonal\n  (∀ n : ℕ, T (n + 1) (n + 1) = n.factorial) ∧\n  -- A125062 = one step below the diagonal\n  (∀ n : ℕ, 1 ≤ n → T (n + 1) n = A125062 n) ∧\n  -- A000290 = second column\n  (∀ n : ℕ, 1 ≤ n → T (n + 1) 2 = n ^ 2) ∧\n  -- A193657(n) = row sums of row n (the entry's rows, numbered from 1)\n  (∀ n : ℕ, 1 ≤ n → ((∑ k ∈ Icc 1 n, T n k : ℕ) : ℤ) = A193657 n) ∧\n  -- A000255(n) = Sum_{k=1..n+3} T(n+3, k) * (-1)^(n+k)\n  (∀ n : ℕ, (A000255 n : ℤ) = ∑ k ∈ Icc 1 (n + 3), (T (n + 3) k : ℤ) * (-1) ^ (n + k))",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A401105",
@@ -701,7 +806,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401105/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401105/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ p : ℕ, p.Prime → p ≠ 2 → ∃ n, ∃ x ∈ pairs n, x.1.1 = p ∨ x.1.2 = p",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A401680",
@@ -714,7 +821,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401680/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401680/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  (∃ b : ℕ → ℕ, IsB b) ∧ ∀ b : ℕ → ℕ, IsB b → ∀ n : ℕ, 1 ≤ n → b n = A006949 n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A401709",
@@ -727,7 +836,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401709/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401709/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → g n ∣ a n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     },
     {
       "id": "A401850",
@@ -740,7 +851,9 @@
       "lean_statement": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401850/Statement.lean",
       "lean_proof": "https://github.com/yigitefeoktar/lean-verified-conjectures/blob/main/MathsFactory/OeisA401850/Proof.lean",
       "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (triangleSets n).Finite ∧ 8 ∣ a n",
-      "added": "2026-12-26"
+      "added": "2026-12-26",
+      "new_result": true,
+      "earlier_work": null
     }
   ]
 }
